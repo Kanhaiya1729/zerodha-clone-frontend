@@ -25,8 +25,8 @@ function Team() {
         <p>Nitin bootstraped and founded zerodha in 2019 to overcome the hurdle he faced during his decade long stint as a trader. Today, Zerodha has changed the landscape of the Indian broking industry. </p> 
         <p>He is a member of the SEBI Secondary Market Advisory Comittee (SMAC) and the Market Data Advisiory Comittee(MDAC). </p>
         <p>Playing basketball is his zen.</p>
-        <p>Connect <a href="" style={{textDecoration:"none"}}>onHomepage</a>/<a href=""  style={{textDecoration:"none"}}>TradingQnA</a>
-        /<a href="" style={{textDecoration:"none"}}>Twitter</a></p>
+        <p>Connect <a href="/" style={{textDecoration:"none"}}>onHomepage</a>/<a href="/"  style={{textDecoration:"none"}}>TradingQnA</a>
+        /<a href="/" style={{textDecoration:"none"}}>Twitter</a></p>
         </div>
       </div>
     </div>

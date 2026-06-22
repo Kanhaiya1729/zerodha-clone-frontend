@@ -6,7 +6,7 @@ function Hero() {
         <h4>
           Support Portal
         </h4>
-        <a href=''>Track Tickets</a>
+        <a href='/'>Track Tickets</a>
       </div>
       <div className="row p-5 m-3 " >
         <div className="col-6 p-5" >
@@ -21,8 +21,8 @@ function Hero() {
         <div className="col-6 p-5 " >
             <h1>Featured</h1>
             <ol>
-              <li>< a href=''>Current Takeovers and Delisting-janurary 2024 </a></li>
-              <li><a href=''>Latest intraday leverage-MIS & CO </a></li>
+              <li>< a href='/'>Current Takeovers and Delisting-janurary 2024 </a></li>
+              <li><a href='/'>Latest intraday leverage-MIS & CO </a></li>
             </ol>
            
         </div>

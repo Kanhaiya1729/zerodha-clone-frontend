@@ -6,7 +6,7 @@ function Pricing() {
                 <div className='col-4'>
                     <h1 className='mb-3'>Unbeatble pricing </h1>
                     <p>We pioneered the concept of discount broking and price transparency in india .Flat fees and no hidden charge </p>
-                     <a href='' className='mx-10 ' style={{textDecoration:"none"}}>see pricing <i class="fa-solid fa-arrow-right"></i></a>
+                     <a href='/' className='mx-10 ' style={{textDecoration:"none"}}>see pricing <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div className='col-2'></div>
                 <div className='col-6 mb-5'>

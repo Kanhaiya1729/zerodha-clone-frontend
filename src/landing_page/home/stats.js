@@ -22,8 +22,8 @@ function Stats() {
               <div className='col-6'>
                 <img src='Media/ecosystem.png' style={{width:"90%"}}/>
                 <div className='text-centered'>
-                    <a href='' className='mx-10 ' style={{textDecoration:"none"}}>Explore our product  <i class="fa-solid fa-arrow-right"></i></a>
-                    <a href='' className='' style={{textDecoration:"none"}}>Try kite</a>
+                    <a href='/' className='mx-10 ' style={{textDecoration:"none"}}>Explore our product  <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href='/' className='' style={{textDecoration:"none"}}>Try kite</a>
                 </div>
               </div>
               </div>

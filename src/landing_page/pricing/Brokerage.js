@@ -4,7 +4,7 @@ function Brokerage(){
         <div className="container">
       <div className="row p-5 mt-5 text-center ">
         <div className="col-8 p-4 ">
-           <a href='' style={{textDecoration:"none"}}><h3  className='fs-4'>Brokerage calculator</h3></a>
+           <a href='/' style={{textDecoration:"none"}}><h3  className='fs-4'>Brokerage calculator</h3></a>
            <ul style={{textAlign:"left",lineHeight:"2.5"}}
            className='text-muted fs-7'>
             <li>
@@ -32,7 +32,7 @@ function Brokerage(){
            </ul>
             </div>
          <div className="col-4 p-4">
-             <a href='' style={{textDecoration:"none"}}><h3 className='fs-4' >List of charges</h3></a>
+             <a href='/' style={{textDecoration:"none"}}><h3 className='fs-4' >List of charges</h3></a>
             </div>
  
       </div>
