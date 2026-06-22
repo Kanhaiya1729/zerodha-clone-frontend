@@ -5,7 +5,7 @@ function Footer() {
       <div className="container border-top mt-5 " >
          <div className='row mt-5'>
             <div className='col'>
-                <img src='Media/logo.svg' style={{width:"50%"}} />
+                <img src='Media/logo.svg' style={{width:"50%"}}  alt=""/>
                 <p>&copy; 2010-2024,Not Zerodha Broking Ltd. All rights reserved</p>
                 <i className="fa-brands fa-twitter"></i> 
                 <i className="fa-brands fa-facebook"></i>

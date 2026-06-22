@@ -17,6 +17,7 @@ function Team() {
                filter: "grayscale(100%)",
                marginLeft:"50px"
             }}
+            alt=""
           />
           <h4 className="mt-3 text-center ">Kanhaiya Sahani</h4>
           <h6>(Developer)</h6>

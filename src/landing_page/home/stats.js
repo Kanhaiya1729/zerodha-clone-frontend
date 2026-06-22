@@ -20,7 +20,7 @@ function Stats() {
                  <p className='text-muted'>With initiative like Nudge and kill switch, we don't just faciliate transcation, but actively help you do better with your money  </p>
             </div>
               <div className='col-6'>
-                <img src='Media/ecosystem.png' style={{width:"90%"}}/>
+                <img src='Media/ecosystem.png' style={{width:"90%"}} alt=""/>
                 <div className='text-centered'>
                     <a href='/' className='mx-10 ' style={{textDecoration:"none"}}>Explore our product  <i class="fa-solid fa-arrow-right"></i></a>
                     <a href='/' className='' style={{textDecoration:"none"}}>Try kite</a>
