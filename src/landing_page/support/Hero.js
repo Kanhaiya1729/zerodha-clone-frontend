@@ -13,10 +13,10 @@ function Hero() {
           <h1 className='fs-3'>Search for an answer or browse help topics to create a ticket</h1>
           <input className='mt-3 mb-3 '  placeholder='Eg. how do i activate F&O,why is my order getting rejected'/>
           <br/>
-          <a className=''style={{marginLeft:'1px'}}  href=''>Track account opening</a>
-          <a className=''style={{marginLeft:'30px'}}  href=''>Track segment activation </a>
-          <a className=''style={{marginLeft:'30px'}}  href=''>Intraday margins</a>
-          <a className=''style={{marginLeft:'30px'}}  href=''>Kite user</a>
+          <a className=''style={{marginLeft:'1px'}}  href='/'>Track account opening</a>
+          <a className=''style={{marginLeft:'30px'}}  href='/'>Track segment activation </a>
+          <a className=''style={{marginLeft:'30px'}}  href='/'>Intraday margins</a>
+          <a className=''style={{marginLeft:'30px'}}  href='/'>Kite user</a>
         </div>
         <div className="col-6 p-5 " >
             <h1>Featured</h1>

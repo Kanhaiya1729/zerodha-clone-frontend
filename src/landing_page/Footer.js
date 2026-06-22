@@ -16,43 +16,43 @@ function Footer() {
             </div>
              <div className='col' style={{textDecoration:"none"}}>
                 <p>Company</p>
-                <a href="">About</a>
+                <a href="/">About</a>
                 <br/>
-                <a href="">Products</a>
+                <a href="/">Products</a>
                  <br/>
-                <a href="">Pricing</a>
+                <a href="/">Pricing</a>
                  <br/>
-                <a href="">Referral programme</a>
+                <a href="/">Referral programme</a>
                  <br/>
-                <a href="">Career</a>
+                <a href="/">Career</a>
                  <br/>
-                <a href="">Zerodha,tech</a>
+                <a href="/">Zerodha,tech</a>
                  <br/>
-                <a href="">Press & Media</a>
+                <a href="/">Press & Media</a>
                  <br/>
-                <a href="">Zerodha cares(CSR)</a>
+                <a href="/">Zerodha cares(CSR)</a>
 
              </div>
               <div className='col'>
                  <p>Support </p>
-                 <a href="">Contact</a>
+                 <a href="/">Contact</a>
                 <br/>
-                <a href="">Support Portal</a>
+                <a href="/">Support Portal</a>
                  <br/>
-                <a href="">Z-Coonect blog</a>
+                <a href="/">Z-Coonect blog</a>
                  <br/>
-                <a href="">List of charges</a>
+                <a href="/">List of charges</a>
                  <br/>
-                <a href="">Downloads & resources</a>
+                <a href="/">Downloads & resources</a>
                 
               </div>
                <div className='col'>
                  <p>Account</p>
-                 <a href="">Open an account</a>
+                 <a href="/">Open an account</a>
                 <br/>
-                <a href="">Fund transfer</a>
+                <a href="/">Fund transfer</a>
                  <br/>
-                <a href="">60 day challenge</a>
+                <a href="/">60 day challenge</a>
                 
                </div>
             
